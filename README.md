@@ -1,4 +1,4 @@
-# Abaleke Uche (MichaelBrown00)
+# Abaleke Uche 
 
 Full-Stack & Frontend Engineer building production web apps, UI systems, and APIs in Next.js, React, TypeScript, Tailwind CSS, Python, Node.js, and Firebase.
 
